@@ -4,6 +4,36 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>1599 Accesorios | Brilla con tu estilo</title>
+    <meta name="description" content="1599 Accesorios - Brilla con tu estilo" />
+    <meta name="author" content="Samuel Alejandro Claros Garcia" />
+    <!-- Open Graph (WhatsApp y redes sociales) -->
+    <meta
+      property="og:title"
+      content="1599 Accesorios | Pañuelos, Aros y Pulseras"
+    />
+    <meta
+      property="og:description"
+      content="Descubre hermosos accesorios que elevan tu estilo."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://wdd330-1599-final-project.onrender.com/images/1599logo.webp"
+    />
+    <meta
+      property="og:url"
+      content="https://wdd330-1599-final-project.onrender.com/"
+    />
+    <!-- FavIcon -->
+    <link rel="icon" href="/images/1599logo.webp" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Estilos y Scripts -->
     <link rel="stylesheet" href="/css/style.css" />
     <script src="/js/main.js" type="module"></script>
   </head>
@@ -12,10 +42,74 @@
     <header id="main-header" class="header"></header>
 
     <main>
-      <h1>Bienvenida a 1599 Accesorios</h1>
-      <p>Tu tienda de joyería y accesorios.</p>
-    </main>
+      <section class="hero">
+        <picture class="hero-media">
+          <source media="(max-width: 769px)" srcset="/images/homeHero.webp" />
+          <img
+            src="/images/homeHero.webp"
+            alt="Pañoletas, aros y pulseras de 1599 Accesorios"
+          />
+        </picture>
+        <div class="hero-overlay">
+          <p class="hero-eyebrow">1599 Accesorios</p>
+          <h1 class="hero-title">Brilla con tu estilo</h1>
+          <p class="hero-subtitle">
+            Pañuelos importados desde Sevilla, aros y pulseras hechas a mano
+          </p>
+          <a href="/store/index.html" class="hero-cta">Ver catálogo</a>
+        </div>
+      </section>
 
+      <section class="advantages">
+        <div class="deliveryContainer">
+          <img
+            src="/images/delivery.webp"
+            alt="Imagen Delivery"
+            loading="lazy"
+            width="30"
+            height="30"
+            class="deliveryImg"
+          />
+          <p class="deliveryText">Envíos a toda Bolivia.</p>
+        </div>
+        <div class="paymentMethodContainer">
+          <img
+            src="/images/creditCard.webp"
+            alt="Aceptamos pago por tarjeta o qr"
+            loading="lazy"
+            width="30"
+            height="30"
+            class="paymentMethodImg"
+          />
+          <p class="paymentMethodText">Aceptamos pago con tarjeta o qr.</p>
+        </div>
+        <div class="salesContainer">
+          <img
+            src="/images/sales.webp"
+            alt="Productos de alta calidad"
+            loading="lazy"
+            width="30"
+            height="30"
+            class="salesImg"
+          />
+          <p class="salesText">Productos de alta calidad.</p>
+        </div>
+      </section>
+
+      <section class="topProductsContainer">
+        <h2>Productos mas Vendidos</h2>
+        <section class="topProducts" id="topProducts"></section>
+      </section>
+
+      <section class="topReviewsContainer">
+        <h2>Reseñas</h2>
+        <section class="reviews" id="reviews"></section>
+      </section>
+
+      <a href="/store/index.html" class="ctaLink"
+        ><button class="ctaButton">¡Comprar ahora!</button></a
+      >
+    </main>
     <footer id="main-footer" class="footer"></footer>
   </body>
 </html>
