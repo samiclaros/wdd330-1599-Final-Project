@@ -1,5 +1,5 @@
 export function productCardTemplate(product) {
-  const price = Number(product.precioBOB ?? product.precio_BOB ?? 0).toFixed(2);
+  const price = Number(product.precioBob ?? product.precioBob ?? 0).toFixed(2);
   const sales = Number(product.ventas ?? 0);
   const image = product.imagen || "/images/1599logo.webp";
   const name = product.nombre || "Producto 1599";
