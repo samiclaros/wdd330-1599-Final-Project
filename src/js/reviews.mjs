@@ -1,5 +1,5 @@
 const url =
-  "https://api.sheety.co/a51adcbe61dc1c7f9a1674f10b243b61/1599AccesoriosCatalogo/reviews";
+  "https://api.sheety.co/a51adcbe61dc1c7f9a1674f10b243b61/1599AccesoriosCatalogo/review";
 
 export async function getReviews() {
   const response = await fetch(url);
@@ -7,7 +7,7 @@ export async function getReviews() {
     throw new Error(`HTTP error: ${response.status}`);
   }
   const data = await response.json();
-  return data.reviews || [];
+  return data.review || [];
 }
 
 export async function createReview(reviewData) {

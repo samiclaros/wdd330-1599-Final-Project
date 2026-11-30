@@ -3,8 +3,6 @@ import { getTopProducts } from "./productsApi.mjs";
 import { productCardTemplate } from "./catalog.mjs";
 import { renderReviews } from "./reviews.mjs";
 
-loadHeaderFooter();
-
 export async function renderTopProducts() {
   const container = document.querySelector("#topProducts");
   if (!container) return;
@@ -19,5 +17,6 @@ export async function renderTopProducts() {
   }
 }
 
+loadHeaderFooter();
 renderTopProducts();
 renderReviews();
