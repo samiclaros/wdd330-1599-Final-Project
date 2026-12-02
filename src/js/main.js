@@ -1,6 +1,6 @@
 import { loadHeaderFooter } from "./headerFooter.mjs";
 import { getTopProducts } from "./productsApi.mjs";
-import { productCardTemplate } from "./catalog.mjs";
+import { productCardTemplate } from "./store.mjs";
 import { renderReviews } from "./reviews.mjs";
 
 export async function renderTopProducts() {
