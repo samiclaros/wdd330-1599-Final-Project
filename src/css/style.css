@@ -494,7 +494,7 @@ main {
 
 /* STORE MAIN */
 
-/* PRODUCT DETAIL */
+/* PRODUCT DETAIL PAGE */
 
 .productDetailed {
   padding: 1.25rem 1rem;
@@ -548,7 +548,68 @@ main {
   margin-top: 0.25rem;
 }
 
-/* PRODUCT DETAIL */
+/* PRODUCT DETAIL PAGE */
+
+/* ABOUT US */
+
+.aboutUsTitle {
+  text-align: center;
+}
+
+.purposeParagraph {
+  margin: 0;
+  padding: 1.5rem 1rem 0.75rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--text-primary);
+}
+
+.ceo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem 1rem 1.75rem;
+  text-align: center;
+}
+
+.ceoImage {
+  display: block;
+  width: 100%;
+  max-width: 13rem;
+  margin-bottom: 1rem;
+}
+
+.ceoImage img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.ceoName {
+  margin: 0 0 0.2rem;
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  line-height: 1.25;
+  color: var(--color-charcoal);
+}
+
+.ceoPar {
+  margin: 0 0 0.9rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-secondary);
+}
+
+.ceoHistory {
+  margin: 0;
+  max-width: 34rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-primary);
+}
+/* ABOUT US */
 
 /* FOOTER */
 .footer {

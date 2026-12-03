@@ -4,18 +4,73 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>1599 Accesorios | Brilla con tu estilo</title>
+    <meta name="description" content="1599 Accesorios - Brilla con tu estilo" />
+    <meta name="author" content="Samuel Alejandro Claros Garcia" />
+    <!-- Open Graph (WhatsApp y redes sociales) -->
+    <meta
+      property="og:title"
+      content="1599 Accesorios | Pañuelos, Aros y Pulseras"
+    />
+    <meta
+      property="og:description"
+      content="Descubre hermosos accesorios que elevan tu estilo."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://wdd330-1599-final-project.onrender.com/images/1599logo.webp"
+    />
+    <meta
+      property="og:url"
+      content="https://wdd330-1599-final-project.onrender.com/"
+    />
+    <!-- FavIcon -->
+    <link rel="icon" href="/images/1599logo.webp" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Estilos y Scripts -->
     <link rel="stylesheet" href="/css/style.css" />
-    <script type="module" src="/js/main.js"></script>
+    <script src="/js/aboutUs.mjs" type="module"></script>
   </head>
 
   <body>
-    <header id="main-header" class="site-header"></header>
+    <header id="main-header" class="header"></header>
 
     <main>
-      <h1>Bienvenida a 1599 Accesorios</h1>
-      <p>Tu tienda de joyería y accesorios.</p>
+      <h1 class="aboutUsTitle">¿Quiénes somos?</h1>
+      <p class="purposeParagraph">
+        En 1599 Accesorios creemos que el estilo nace de los detalles que te
+        hacen sentir auténtica. Nuestro propósito es acercarte piezas con
+        alma—desde pañoletas traídas desde Sevilla hasta pulseras hechas a mano
+        y aros—pensadas para acompañarte con elegancia y naturalidad cada día,
+        recordándote que un pequeño detalle basta para iluminar tu presencia y
+        hacerte brillar con luz propia.
+      </p>
+      <div class="ceo">
+        <picture class="ceoImage">
+          <source media="(max-width: 769px)" srcset="/images/ceoImg.webp" />
+          <img
+            src="/images/ceoImg.webp"
+            alt="Enid Adriana Lazo Bruno - CEO 1599 Accesorios"
+          />
+        </picture>
+        <p class="ceoName">Enid Adriana Lazo Bruno</p>
+        <p class="ceoPar">CEO - 1599 Accesorios</p>
+        <p class="ceoHistory">
+          1599 nació del gusto por los detalles que transforman un día común en
+          algo especial. Cada pieza —desde las pañoletas traídas desde Sevilla
+          hasta las pulseras hechas a mano y los aros— se elige pensando en
+          acompañarte con estilo propio y naturalidad. Más que accesorios, es
+          una invitación a brillar tal como eres en cada momento.
+        </p>
+      </div>
     </main>
 
-    <footer id="main-footer" class="site-footer"></footer>
+    <footer id="main-footer" class="footer"></footer>
   </body>
 </html>
