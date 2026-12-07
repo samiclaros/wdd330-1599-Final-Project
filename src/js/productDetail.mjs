@@ -1,6 +1,7 @@
 import { getParam } from "./utils.mjs";
-import { loadHeaderFooter } from "./headerFooter.mjs";
+import { loadHeaderFooter, updateCartBadge } from "./headerFooter.mjs";
 import { getProducts } from "./productsApi.mjs";
+import { addToCart } from "./cart.mjs";
 
 export function productDetailTemplate(product) {
   const name = product.Nombre || product.nombre || "Producto 1599";
@@ -21,13 +22,9 @@ export function productDetailTemplate(product) {
   `;
 }
 
-function addToCart(product) {
-  const cart = JSON.parse(localStorage.getItem("cart")) || [];
-  cart.push(product);
-  localStorage.setItem("1599Accesorios", JSON.stringify(cart));
-}
-
 async function initProductDetail() {
+  await loadHeaderFooter();
+
   const container = document.querySelector("#productDetailed");
   if (!container) return;
 
@@ -46,9 +43,12 @@ async function initProductDetail() {
 
   const btn = document.querySelector("#addToCart");
   if (btn) {
-    btn.addEventListener("click", () => addToCart(product));
+    btn.addEventListener("click", () => {
+      console.log("clic agregar");
+      addToCart(product);
+      updateCartBadge(true);
+    });
   }
 }
 
-loadHeaderFooter();
 initProductDetail();
