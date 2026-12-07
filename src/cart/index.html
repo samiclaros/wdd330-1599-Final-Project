@@ -30,7 +30,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta Sans:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <!-- Estilos y Scripts -->
@@ -41,9 +41,67 @@
   <body>
     <header id="main-header" class="site-header"></header>
 
-    <main>
-      <h1>Bienvenida a 1599 Accesorios</h1>
-      <p>Tu tienda de joyería y accesorios.</p>
+    <main class="cart-container">
+      <div class="cart-top-bar">
+        <h1 class="cart-heading">Tu Carrito</h1>
+        <span id="cart-items-count" class="cart-items-count">0 Items</span>
+      </div>
+
+      <hr class="cart-divider" />
+
+      <div id="cart-empty" class="cart-empty" hidden>
+        <p>Tu carrito está vacío por el momento.</p>
+        <a href="/store/index.html" class="cart-shop-link">Explorar catálogo</a>
+      </div>
+
+      <section id="cart-section" aria-label="Productos en el carrito">
+        <div class="cart-table-headers" aria-hidden="true">
+          <span class="col-details">Detalles</span>
+          <span class="col-qty">Cantidad</span>
+          <span class="col-price">Precio</span>
+          <span class="col-total">TOTAL</span>
+        </div>
+
+        <ul id="cart-list" class="cart-list"></ul>
+      </section>
+
+      <section
+        id="order-summary"
+        class="order-summary"
+        aria-label="Order Summary"
+      >
+        <h2 class="summary-title">RESUMEN DEL PEDIDO</h2>
+        <hr class="cart-divider" />
+
+        <div class="summary-row">
+          <span class="summary-label"># DE ITEMS</span>
+          <span id="summary-items-total" class="summary-value">Bs. 0.00</span>
+        </div>
+
+        <div class="summary-shipping">
+          <label for="shipping-select" class="summary-label">ENVIO</label>
+          <select id="shipping-select" class="shipping-select">
+            <option value="0" selected>
+              Retiro en punto de entrega (Bs. 0.00)
+            </option>
+            <option value="15">Envío estándar Santa Cruz (Bs. 15.00)</option>
+            <option value="25">Envío express / zona alejada (Bs. 25.00)</option>
+          </select>
+        </div>
+
+        <hr class="cart-divider" />
+
+        <div class="summary-row summary-total-row">
+          <span class="summary-label">COSTO TOTAL</span>
+          <span id="summary-total-cost" class="summary-value">Bs. 0.00</span>
+        </div>
+
+        <div class="summary-checkout-wrap">
+          <button type="button" id="checkout-btn" class="checkout-btn">
+            FINALIZAR COMPRA
+          </button>
+        </div>
+      </section>
     </main>
 
     <footer id="main-footer" class="footer"></footer>
