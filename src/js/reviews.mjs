@@ -1,13 +1,22 @@
 const url =
-  "https://api.sheety.co/a51adcbe61dc1c7f9a1674f10b243b61/1599AccesoriosCatalogo/review";
+  "https://api.sheety.co/82c58654d3192bcd91942197eab58ae8/1599AccesoriosCatalogo/review";
+const CACHE_KEY = "1599_reviews_cache";
 
 export async function getReviews() {
+  const cached = sessionStorage.getItem(CACHE_KEY);
+  if (cached) {
+    return JSON.parse(cached);
+  }
+
   const response = await fetch(url);
   if (!response.ok) {
     throw new Error(`HTTP error: ${response.status}`);
   }
   const data = await response.json();
-  return data.review || [];
+  const reviews = data.review || [];
+
+  sessionStorage.setItem(CACHE_KEY, JSON.stringify(reviews));
+  return reviews;
 }
 
 export async function createReview(reviewData) {
@@ -24,6 +33,9 @@ export async function createReview(reviewData) {
   if (!response.ok) {
     throw new Error(`HTTP error: ${response.status}`);
   }
+
+  // Limpia la caché para que la nueva reseña aparezca al recargar
+  sessionStorage.removeItem(CACHE_KEY);
 
   return response.json();
 }
