@@ -100,11 +100,15 @@ function cartItemTemplate(item) {
     <li class="cart-row" data-id="${item.id}">
       <div class="cart-product-col">
         <img src="${item.image}" alt="${item.name}" class="cart-item-img" />
-        <span class="cart-item-name">${item.name}</span>
-        <span class="cart-item-color">${item.color}</span>
-        <button type="button" class="cart-remove-btn" data-action="remove" data-id="${item.id}">
-          Remove
-        </button>
+
+        <div class="cart-product-info">
+          <span class="cart-item-name">${item.name}</span>
+          <span class="cart-item-color">${item.color}</span>
+
+          <button type="button" class="cart-remove-btn" data-action="remove" data-id="${item.id}">
+            Remove
+          </button>
+        </div>
       </div>
 
       <div class="cart-box" aria-label="Quantity">
